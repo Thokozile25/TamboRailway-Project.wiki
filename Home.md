@@ -7,3 +7,4 @@ Contents
 1. [Solution](Solution) 
 1. [Project Planner](Project-Planner)
 1. [Prototype](Prototype)
+1. Diagram
