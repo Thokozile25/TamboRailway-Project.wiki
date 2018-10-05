@@ -1,6 +1,6 @@
-Functional Requirements
+**# Functional Requirements**
 
-**## System Requirement **
+**### **## System Requirement ****
 
 SR_07 The system must allow the user to login and authorize credentials
 SR_01 The system must notify the users when there is a train delay
@@ -18,7 +18,7 @@ SR_12 The system must detect errors when the user enter information
 SR_ 13 The system must allow the user to input train train schedule information
 SR_14 The system must have a logout function
 
-User:Administrator
+**### User:Administrator**
 
 FR_01 The user must login using their authorized credentials
 FR_02 The user must register new employees
@@ -27,7 +27,7 @@ FR_04 The user must be able to generate reports
 FR_05 The user must be able to update train details
 FR_06 The user must be able to create train schedule from the database
 
-User: Employees
+### **User: Employees**
 
 FR_05 The user must login using their authorized credentials
 FR_06 The user must be able to access all the option in the interface of the system
