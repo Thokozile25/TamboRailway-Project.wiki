@@ -1,10 +1,16 @@
 **# Actors:**
 
 Employer
+***
+
 
 Administrator
+***
+
 
 Scheduling System
+***
+
 
 ### **Use case diagram**
 
