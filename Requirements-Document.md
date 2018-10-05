@@ -1,4 +1,5 @@
 Functional Requirements
+
 **## System Requirement **
 
 SR_07 The system must allow the user to login and authorize credentials
