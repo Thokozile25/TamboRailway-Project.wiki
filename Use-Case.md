@@ -12,7 +12,7 @@ Scheduling System
 ***
 
 
-Use case diagram
+https://github.com/VuyaniMkhombo/Tamborailway-Project/blob/master/Diagrams/Use%20Case.pdf
 
 ### **Employee:**
 Login into the system (Has an existing account with the system)
