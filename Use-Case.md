@@ -12,7 +12,7 @@ Scheduling System
 ***
 
 
-### **Use case diagram**
+Use case diagram
 
 ### **Employee:**
 Login into the system (Has an existing account with the system)
