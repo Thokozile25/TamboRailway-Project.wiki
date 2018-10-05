@@ -8,3 +8,5 @@
 
 ![Cancellation Screen](https://github.com/Thokozile25/TamboRailway-Project/blob/master/Images/5_Prototype_Cancellation%20screen.PNG)
 
+
+![Track](https://github.com/Thokozile25/TamboRailway-Project/blob/master/Images/6_Prototype_Track%20screen.PNG)
